@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emaan Zahid | Elite Software Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root { --accent: #00f2ff; --bg: #030712; }
+        body { background-color: var(--bg); color: #f3f4f6; font-family: 'Outfit', sans-serif; overflow-x: hidden; }
+        
+        .hero-gradient { background: radial-gradient(circle at 50% 50%, #1e1b4b 0%, #030712 100%); }
+
+        .stat-card {
+            background: linear-gradient(145deg, rgba(30, 41, 59, 0.4), rgba(15, 23, 42, 0.4));
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .stat-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 242, 255, 0.1);
+        }
+
+        .text-glow { text-shadow: 0 0 15px rgba(0, 242, 255, 0.5); }
+        
+        .skill-progress {
+            height: 6px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 10px;
+            position: relative;
+            overflow: hidden;
+        }
+        .skill-progress::after {
+            content: '';
+            position: absolute;
+            left: 0; top: 0; height: 100%;
+            background: var(--accent);
+            box-shadow: 0 0 10px var(--accent);
+        }
+        
+        
+        .w-java::after { width: 70%; }
+        .w-cpp::after { width: 60%; }
+        .w-sql::after { width: 80%; }
+        .w-web::after { width: 85%; }
+
+        .nav-link::after {
+            content: ''; display: block; width: 0; height: 1px;
+            background: var(--accent); transition: width .3s;
+        }
+        .nav-link:hover::after { width: 100%; }
+    </style>
+</head>
+<body class="hero-gradient">
+
+    <nav class="fixed top-0 w-full z-50 px-8 py-6 flex justify-between items-center bg-[#030712]/90 backdrop-blur-2xl border-b border-white/5">
+        <div class="text-xl font-bold tracking-[0.2em] text-glow uppercase">Emaan<span class="text-sky-400">Zahid</span></div>
+        <div class="hidden md:flex space-x-10 text-[10px] uppercase tracking-[0.3em] font-bold">
+            <a href="#about" class="nav-link">Education</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#skills" class="nav-link">Stack</a>
+            <a href="#contact" class="px-5 py-2 border border-sky-400 text-sky-400 hover:bg-sky-400 hover:text-black transition">Get in Touch</a>
+        </div>
+    </nav>
+
+    <section class="min-h-screen flex flex-col justify-center px-8 md:px-24 pt-20">
+        <p class="text-sky-400 font-mono mb-4 tracking-[0.4em] uppercase text-xs">Software Engineering Portfolio</p>
+        <h1 class="text-6xl md:text-[110px] font-bold leading-tight tracking-tighter mb-8">
+            EMAAN <br> ZAHID.
+        </h1>
+        <div class="flex flex-col md:flex-row md:items-center gap-10">
+            <p class="max-w-md text-gray-400 text-lg border-l border-sky-500/50 pl-8 leading-relaxed font-light">
+                Engineering student at the <span class="text-white">University of Gujrat</span>. Transforming complex logic into elegant, scalable digital architectures.
+            </p>
+            <div class="flex gap-4">
+                <div class="stat-card px-8 py-4 rounded-2xl border-l-4 border-l-sky-500">
+                    <span class="block text-3xl font-bold text-glow">3.55</span>
+                    <span class="text-[10px] uppercase tracking-widest text-gray-500">CGPA</span>
+                </div>
+                <div class="stat-card px-8 py-4 rounded-2xl">
+                    <span class="block text-3xl font-bold text-glow">06</span>
+                    <span class="text-[10px] uppercase tracking-widest text-gray-500">Semester</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-32 px-8 md:px-24">
+        <div class="grid md:grid-cols-2 gap-20">
+            <div class="space-y-6">
+                <h2 class="text-4xl font-bold tracking-tighter">Academic <br> Excellence</h2>
+                <div class="h-1 w-20 bg-sky-500"></div>
+            </div>
+            <div class="stat-card p-10 rounded-3xl">
+                <h3 class="text-2xl font-bold mb-2">BS Software Engineering</h3>
+                <p class="text-sky-400 mb-6 uppercase tracking-widest text-sm">University of Gujrat (UOG)</p>
+                <p class="text-gray-400 leading-relaxed font-light">
+                    Focused on Software Metrics, Web Engineering, and Advanced Database Systems. Consistently maintaining high academic standards while developing practical industry skills.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-32 px-8 md:px-24 bg-white/[0.02]">
+        <h2 class="text-[10px] uppercase tracking-[0.6em] text-sky-500 mb-16 font-bold">Featured Projects</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="stat-card p-10 rounded-[40px] h-[350px] flex flex-col justify-between">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">Library <br> Management</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Automated system for book tracking and inventory analytics built with Java and MySQL.</p>
+                </div>
+                <div class="text-[10px] font-bold text-sky-400 tracking-widest uppercase">Java / SQL Integration</div>
+            </div>
+            <div class="stat-card p-10 rounded-[40px] h-[350px] flex flex-col justify-between">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">Aura Coffee <br> Portal</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">A professional web interface showcasing responsive UI/UX principles and interactive JS.</p>
+                </div>
+                <div class="text-[10px] font-bold text-sky-400 tracking-widest uppercase">Frontend Architecture</div>
+            </div>
+            <div class="stat-card p-10 rounded-[40px] h-[350px] flex flex-col justify-between border-sky-500/30">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">Personal <br> Portfolio</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">A high-performance digital resume reflecting clean code and modern aesthetic standards.</p>
+                </div>
+                <div class="text-[10px] font-bold text-sky-400 tracking-widest uppercase">Modern Web Stack</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-32 px-8 md:px-24">
+        <div class="max-w-5xl">
+            <h2 class="text-5xl font-bold mb-16 tracking-tighter">The <span class="text-sky-400">Arsenal.</span></h2>
+            <div class="grid md:grid-cols-2 gap-x-20 gap-y-12">
+                <div class="space-y-4">
+                    <div class="flex justify-between font-bold text-sm tracking-widest uppercase">
+                        <span>Java Development</span>
+                        <span class="text-sky-400">70%</span>
+                    </div>
+                    <div class="skill-progress w-java"></div>
+                </div>
+                <div class="space-y-4">
+                    <div class="flex justify-between font-bold text-sm tracking-widest uppercase">
+                        <span>Database (MySQL/SQL)</span>
+                        <span class="text-sky-400">80%</span>
+                    </div>
+                    <div class="skill-progress w-sql"></div>
+                </div>
+                <div class="space-y-4">
+                    <div class="flex justify-between font-bold text-sm tracking-widest uppercase">
+                        <span>C++ Programming</span>
+                        <span class="text-sky-400">60%</span>
+                    </div>
+                    <div class="skill-progress w-cpp"></div>
+                </div>
+                <div class="space-y-4">
+                    <div class="flex justify-between font-bold text-sm tracking-widest uppercase">
+                        <span>Frontend (HTML/CSS/JS)</span>
+                        <span class="text-sky-400">85%</span>
+                    </div>
+                    <div class="skill-progress w-web"></div>
+                </div>
+            </div>
+            
+            <div class="mt-20 flex flex-wrap gap-4">
+                <span class="px-6 py-2 bg-sky-500/10 border border-sky-500/20 rounded-full text-[10px] font-bold tracking-widest uppercase">Data Structures</span>
+                <span class="px-6 py-2 bg-sky-500/10 border border-sky-500/20 rounded-full text-[10px] font-bold tracking-widest uppercase">Asp.net framework</span>
+                <span class="px-6 py-2 bg-sky-500/10 border border-sky-500/20 rounded-full text-[10px] font-bold tracking-widest uppercase">Git / Version Control</span>
+                <span class="px-6 py-2 bg-sky-500/10 border border-sky-500/20 rounded-full text-[10px] font-bold tracking-widest uppercase">Object Oriented Programming</span>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="py-32 px-8 md:px-24 border-t border-white/5 bg-black/20">
+        <div class="flex flex-col md:flex-row justify-between gap-16">
+            <div class="max-w-xl">
+                <h2 class="text-6xl font-bold mb-8 tracking-tighter italic">Let's Connect.</h2>
+                <p class="text-gray-400 mb-8 leading-relaxed">
+                    Always open to discussing software architecture, backend challenges, or research collaborations. Feel free to reach out.
+                </p>
+                <div class="space-y-4">
+                    <p class="text-sky-400 font-bold border-b border-sky-400/20 pb-2 inline-block">emaanzahid273@example.com</p>
+                    <div class="flex space-x-6 text-2xl pt-4">
+                        <a href="https://www.linkedin.com/in/emaan-zahid-98a5b7404/" class="hover:text-sky-400 transition"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.github.com/Emaan-Zahid" class="hover:text-sky-400 transition"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="flex flex-col justify-end text-right">
+                <p class="text-[10px] tracking-[0.4em] text-gray-700 uppercase">Emaan Zahid &copy; 2026</p>
+                <p class="text-[10px] tracking-[0.4em] text-gray-700 uppercase">Built for Excellence</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
